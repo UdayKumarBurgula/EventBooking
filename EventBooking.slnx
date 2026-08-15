@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Readme.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/EventBooking.Api/EventBooking.Api.csproj" />
+    <Project Path="src/EventBooking.Domain/EventBooking.Domain.csproj" />
+    <Project Path="src/EventBooking.Infrastructure/EventBooking.Infrastructure.csproj" />
+  </Folder>
+</Solution>
